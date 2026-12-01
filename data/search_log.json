@@ -554,5 +554,97 @@
   "truncated": [],
   "seen": 5367,
   "kept": 5367
+ },
+ {
+  "run": "2026-12-01T04:42:19+00:00",
+  "windows": [
+   {
+    "query": "cpv",
+    "start": "2026-09-01",
+    "end": "2026-09-15",
+    "total": 450,
+    "fetched": 450
+   },
+   {
+    "query": "cpv",
+    "start": "2026-09-16",
+    "end": "2026-09-30",
+    "total": 719,
+    "fetched": 719
+   },
+   {
+    "query": "cpv",
+    "start": "2026-10-01",
+    "end": "2026-10-16",
+    "total": 918,
+    "fetched": 918
+   },
+   {
+    "query": "cpv",
+    "start": "2026-10-17",
+    "end": "2026-10-24",
+    "total": 635,
+    "fetched": 635
+   },
+   {
+    "query": "cpv",
+    "start": "2026-10-25",
+    "end": "2026-10-31",
+    "total": 430,
+    "fetched": 430
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-01",
+    "end": "2026-11-08",
+    "total": 363,
+    "fetched": 363
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-09",
+    "end": "2026-11-15",
+    "total": 683,
+    "fetched": 683
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-16",
+    "end": "2026-11-19",
+    "total": 697,
+    "fetched": 697
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-20",
+    "end": "2026-11-23",
+    "total": 471,
+    "fetched": 471
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-24",
+    "end": "2026-11-27",
+    "total": 897,
+    "fetched": 897
+   },
+   {
+    "query": "cpv",
+    "start": "2026-11-28",
+    "end": "2026-11-30",
+    "total": 268,
+    "fetched": 268
+   },
+   {
+    "query": "cpv",
+    "start": "2026-12-01",
+    "end": "2026-12-01",
+    "total": 2,
+    "fetched": 2
+   }
+  ],
+  "truncated": [],
+  "seen": 6533,
+  "kept": 6533
  }
 ]
